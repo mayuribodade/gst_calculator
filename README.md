@@ -16,13 +16,8 @@
 - 
 ## 📸 Screenshots
 
-### UI
-![UI](screenshots\UIimage.png)
-
-### Dark Mode
-![Dark](screenshots\Darkmode.png)
-
-### History
+![UI](screenshots/ui.png)
+![Dark](screenshots/dark.png)
 ![History](screenshots/history.png)
 
 ## 📌 How to Use
