@@ -1,39 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>GST Calculator</title>
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GST Calculator</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+<button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+
 <div class="container">
-    <h2>GST Calculator</h2>
+    <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+    <h2>💰 GST Calculator</h2>
 
     <!-- Amount Input -->
-    <input type="number" placeholder="Enter Amount">
+    <input type="number" id="amount" placeholder="Enter Amount">
 
-    <!-- GST Dropdown -->
-    <select>
-        <option>Select GST %</option>
-        <option>5%</option>
-        <option>12%</option>
-        <option>18%</option>
-        <option>28%</option>
+    <!-- GST Mode Toggle -->
+    <div class="toggle">
+        <label>
+            <input type="radio" name="gstMode" value="dropdown" checked onchange="toggleGSTMode()">
+            Use Dropdown
+        </label>
+
+        <label>
+            <input type="radio" name="gstMode" value="custom" onchange="toggleGSTMode()">
+            Custom GST
+        </label>
+    </div>
+
+    <!-- Dropdown -->
+    <select id="gst">
+        <option value="">Select GST %</option>
+        <option value="5">5%</option>
+        <option value="12">12%</option>
+        <option value="18">18%</option>
+        <option value="28">28%</option>
     </select>
 
     <!-- Custom GST -->
-    <input type="number" placeholder="Enter Custom GST %">
+    <input type="number" id="customGST" placeholder="Enter Custom GST %" disabled>
 
     <!-- Buttons -->
-    <button class="add">Add GST</button>
-    <button class="remove">Remove GST</button>
-    <button class="reset">Reset</button>
+    <button class="add" onclick="addGST()">Add GST</button>
+    <button class="remove" onclick="removeGST()">Remove GST</button>
+    <button class="reset" onclick="resetAll()">Reset</button>
 
     <!-- Result -->
     <div id="result">Result will appear here</div>
+
+    <!-- Error -->
+    <div id="error"></div>
+
+    <!-- History -->
+    <h3>📜 History</h3>
+    <ul id="historyList"></ul>
+
+    <button onclick="exportHistory()" class="export">Download History</button>
 </div>
+
+<script src="script.js"></script>
 
 </body>
 </html>
