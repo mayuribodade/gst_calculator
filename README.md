@@ -20,6 +20,9 @@
 ![Dark](screenshots/dark.png)
 ![History](screenshots/history.png)
 
+## 🌐 Live Demo
+https://mayuribodade.github.io/gst_calculator/
+
 ## 📌 How to Use
 1. Enter amount  
 2. Select GST or custom GST  
