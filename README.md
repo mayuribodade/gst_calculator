@@ -13,9 +13,17 @@
 - HTML
 - CSS
 - JavaScript
-
+- 
 ## 📸 Screenshots
-(Add images here later)
+
+### UI
+![UI](screenshots\UIimage.png)
+
+### Dark Mode
+![Dark](screenshots\Darkmode.png)
+
+### History
+![History](screenshots/history.png)
 
 ## 📌 How to Use
 1. Enter amount  
